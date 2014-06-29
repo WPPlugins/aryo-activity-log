@@ -1,9 +1,9 @@
 === ARYO Activity Log ===
-Contributors: KingYes, ariel.k, maor
-Tags: access, administration, activity, community, event, monitor, multisite, multi-users, log, logger, audit log, login, network, stats, security, tracking, madeinisrael, woocommerce
+Contributors: pojo.me, KingYes, ariel.k, maor
+Tags: access, administration, activity, community, event, monitor, multisite, multi-users, log, logger, audit log, login, network, stats, security, tracking, madeinisrael, woocommerce, notifications, email notifications
 Requires at least: 3.5
 Tested up to: 3.9
-Stable tag: 2.1.3
+Stable tag: 2.1.4
 License: GPLv2 or later
 
 Get aware of any activities that are taking place on your dashboard! Imagine it like a black-box for your WordPress site.
@@ -36,6 +36,8 @@ If you have tens of users or more, you really can’t know who did it. This plug
 * <strong>WooCommerce</strong> - Few options updated (will be more soon)
 * <strong>bbPress</strong> - Forums, Topics, Replies, Taxonomies and other actions
 * and much more...
+
+<strong>New!</strong> You are now able to get email notifications once an event you have defined (via rules) has occured. This is useful in cases you must know right away when someone does something on your site.
 
 <h4>What people are saying</h4>
 * <em>“Thanks to this step, we’ve discovered that our site was undergoing a brute force attack”</em> - [artdriver.com](http://www.artdriver.com/wordpress-site-hacked-solution-time/)
@@ -71,6 +73,7 @@ Would you like to like to contribute to Activity Log? You are more than welcome 
 1. The log viewer page
 2. The settings page
 3. Screen Options
+4. Interface for defining notification rules
 
 == Frequently Asked Questions ==
 
@@ -83,6 +86,9 @@ Would you like to like to contribute to Activity Log? You are more than welcome 
 
 
 == Changelog ==
+
+= 2.1.4 =
+* Fixed! Store real IP address in Proxy too ([#53](https://github.com/KingYes/wordpress-aryo-activity-log/issues/53))
 
 = 2.1.3 =
 * New! Added translate: Dutch (nl_NL) - Thanks to [Tom Aalbers](http://securancy.com/) ([#55](https://github.com/KingYes/wordpress-aryo-activity-log/issues/55))
